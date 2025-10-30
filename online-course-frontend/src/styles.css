@@ -1,0 +1,179 @@
+/* ✨ Unique Modern UI Theme ✨ */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #fef6ff, #f3f5ff);
+  color: #202124;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: 0.3px;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🟣 Navigation Bar */
+.nav {
+  background: linear-gradient(90deg, #8b5cf6, #ec4899);
+  color: #fff;
+  padding: 18px 32px;
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  justify-content: flex-start;
+  box-shadow: 0 3px 12px rgba(140, 50, 255, 0.3);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1.1rem;
+  position: relative;
+}
+
+.nav a::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 2px;
+  left: 0;
+  bottom: -4px;
+  background: #ffe4f3;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* 🧩 Main Container */
+.container {
+  padding: 50px;
+  max-width: 1100px;
+  margin: 50px auto;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.container:hover {
+  transform: translateY(-4px);
+}
+
+/* 📝 Form Elements */
+.form {
+  max-width: 520px;
+  margin: 25px 0;
+}
+
+.form input,
+.form select,
+.form textarea,
+.form button {
+  width: 100%;
+  padding: 14px 16px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 1px solid #e0e0e0;
+  font-size: 1rem;
+  transition: all 0.25s ease;
+  background: #f9f9ff;
+}
+
+.form input:focus,
+.form select:focus,
+.form textarea:focus {
+  border-color: #a855f7;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(168, 85, 247, 0.2);
+  outline: none;
+}
+
+/* 🌟 Button Style */
+.form button {
+  background: linear-gradient(90deg, #a855f7, #ec4899);
+  color: #fff;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: all 0.3s ease;
+}
+
+.form button:hover {
+  background: linear-gradient(90deg, #9333ea, #db2777);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(236, 72, 153, 0.3);
+}
+
+/* 🪄 Card Style */
+.card {
+  padding: 20px;
+  border: 1px solid #f1f1f1;
+  border-radius: 14px;
+  margin: 14px 0;
+  background: linear-gradient(135deg, #faf5ff, #fdf2f8);
+  transition: 0.3s ease;
+}
+
+.card:hover {
+  border-color: #d8b4fe;
+  box-shadow: 0 4px 16px rgba(168, 85, 247, 0.15);
+}
+
+/* 🔲 Grid Layout */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+/* 🩶 Muted Text */
+.muted {
+  color: #6b7280;
+  font-size: 0.95rem;
+}
+
+/* 🌬️ Smooth Transitions */
+* {
+  transition: all 0.25s ease-in-out;
+}
+
+/* 🌒 Optional Dark Mode */
+@media (prefers-color-scheme: dark) {
+  body {
+    background: linear-gradient(135deg, #1e1b2e, #2a253f);
+    color: #e5e7eb;
+  }
+
+  .container {
+    background: #2e2a3f;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.5);
+  }
+
+  .form input,
+  .form select,
+  .form textarea {
+    background: #3b3455;
+    border-color: #524b6b;
+    color: #fff;
+  }
+
+  .card {
+    background: linear-gradient(135deg, #312e4a, #3d375c);
+    border-color: #4c4470;
+  }
+}
